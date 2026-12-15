@@ -1,0 +1,10 @@
+# Goal
+float32 min_angle
+float32 max_angle
+float32 duration_sec
+---
+# Result
+ObstacleArray summary
+---
+# Feedback
+int32 obstacles_found

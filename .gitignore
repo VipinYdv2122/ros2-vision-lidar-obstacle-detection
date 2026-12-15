@@ -1,0 +1,20 @@
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+
+# Large recorded rosbag2 datasets (keep helper script and README)
+src/perception_pipeline/bags/*/
+!src/perception_pipeline/bags/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

@@ -1,0 +1,9 @@
+int32 id
+string label
+float32 distance_m
+float32 bearing_rad
+int32 bbox_x
+int32 bbox_y
+int32 bbox_w
+int32 bbox_h
+float32 confidence
